@@ -34,8 +34,6 @@ JalAlert_AI_Project/backend_audit_bundle.txt
 JalAlert_AI_Project/project_audit_report.txt
 project_audit_report.txt
 
-# Empty, unfinished backend placeholder
-JalAlert_AI_Project/backend/main.py
 
 # Accidental parent-level npm file
 /package-lock.json
